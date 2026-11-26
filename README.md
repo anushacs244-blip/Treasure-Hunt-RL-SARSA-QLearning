@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏆 Treasure Hunt RL — CSA4708 CA2 Project
 **10-Level GridWorld with SARSA & Q-Learning (Module 3: TD Learning)**
 
@@ -62,3 +63,7 @@ Open the URL shown (usually http://localhost:8501). For classroom projector, use
 - `requirements.txt` — Dependencies
 - `README.md` — This file
 - `PPT_Outline.md` — Slide-by-slide PPT content with speaker notes
+=======
+# Treasure-Hunt-RL-SARSA-QLearning
+An interactive 10-level Treasure Hunt game using Reinforcement Learning, implementing SARSA and Q-Learning algorithms to train an AI agent for intelligent pathfinding.
+>>>>>>> 8dc163afbab26ba2be1f76c5c9de90f8b7fbf0e0
